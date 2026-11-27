@@ -2736,7 +2736,10 @@
   "th": "ภาษาไทย",
   "vi": "Tiếng Việt",
   "pl": "Polski",
-  "blkFom": "Süre dolmadan balıkçı ile balık tut."
+  "blkFom": "Süre dolmadan balıkçı ile balık tut.",
+  "msg_g1": "Oyun Güncellendi",
+  "msg_g2": "Rise of the Shadows için yeni bir sürüm yayınlandı.\nOyuna devam etmek için lütfen güncelleyin.",
+  "msg_g3": "GÜNCELLE"
 
 
 

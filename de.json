@@ -2746,8 +2746,10 @@
   "th": "ภาษาไทย",
   "vi": "Tiếng Việt",
   "pl": "Polski",
-  "blkFom": "Fange Fische mit dem Fischer, bevor die Zeit abläuft."
-
+  "blkFom": "Fange Fische mit dem Fischer, bevor die Zeit abläuft.",
+  "msg_g1": "Spiel aktualisiert",
+  "msg_g2": "Eine neue Version für Rise of the Shadows wurde veröffentlicht.\nBitte aktualisiere das Spiel, um fortzufahren.",
+  "msg_g3": "AKTUALISIEREN"
 
 
 

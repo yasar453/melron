@@ -2747,7 +2747,10 @@
   "th": "ภาษาไทย",
   "vi": "Tiếng Việt",
   "pl": "Polski",
-  "blkFom": "Tangkap ikan bersama nelayan sebelum waktu habis."
+  "blkFom": "Tangkap ikan bersama nelayan sebelum waktu habis.",
+  "msg_g1": "Game Diperbarui",
+  "msg_g2": "Versi baru untuk Rise of the Shadows telah dirilis.\nSilakan perbarui untuk melanjutkan bermain.",
+  "msg_g3": "PERBARUI"
 
 
 }

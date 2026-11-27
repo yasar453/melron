@@ -2743,5 +2743,8 @@
   "th": "ภาษาไทย",
   "vi": "Tiếng Việt",
   "pl": "Polski",
-  "blkFom": "Pesque com o pescador antes que o tempo acabe."
+  "blkFom": "Pesque com o pescador antes que o tempo acabe.",
+  "msg_g1": "Jogo atualizado",
+  "msg_g2": "Uma nova versão de Rise of the Shadows foi lançada.\nAtualize para continuar jogando.",
+  "msg_g3": "ATUALIZAR"
 }

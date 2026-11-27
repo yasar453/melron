@@ -2744,7 +2744,10 @@
   "th": "ภาษาไทย",
   "vi": "Tiếng Việt",
   "pl": "Polski",
-  "blkFom": "Pesca con il pescatore prima che scada il tempo."
+  "blkFom": "Pesca con il pescatore prima che scada il tempo.",
+  "msg_g1": "Gioco aggiornato",
+  "msg_g2": "È stata rilasciata una nuova versione per Rise of the Shadows.\nAggiorna per continuare a giocare.",
+  "msg_g3": "AGGIORNA"
 
 
 }

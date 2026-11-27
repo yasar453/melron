@@ -2743,6 +2743,9 @@
   "th": "ภาษาไทย",
   "vi": "Tiếng Việt",
   "pl": "Polski",
-  "blkFom": "Prinde pește cu pescarul înainte să expire timpul."
+  "blkFom": "Prinde pește cu pescarul înainte să expire timpul.",
+  "msg_g1": "Joc actualizat",
+  "msg_g2": "A fost lansată o nouă versiune pentru Rise of the Shadows.\nTe rugăm să actualizezi pentru a continua.",
+  "msg_g3": "ACTUALIZEAZĂ"
 
 }

@@ -3597,6 +3597,11 @@
     "fileName": "newPowerPop",
     "localPath": "export.reminder.change.newPowerPop",
     "class": "change"
+  },
+  "723": {
+    "fileName": "KartalTeslim",
+    "localPath": "export.city.move.chranim.KartalTeslim",
+    "class": "city"
   }
 }
 
