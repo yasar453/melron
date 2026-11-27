@@ -2680,5 +2680,8 @@
   "vi": "Tiếng Việt",
   "th": "ภาษาไทย",
   "pl": "Polski",
-  "blkFom": "Đánh bắt cá cùng ngư dân trước khi hết giờ."
+  "blkFom": "Đánh bắt cá cùng ngư dân trước khi hết giờ.",
+  "msg_g1": "Trò chơi đã cập nhật",
+  "msg_g2": "Đã phát hành phiên bản mới cho Rise of the Shadows.\nVui lòng cập nhật để tiếp tục chơi.",
+  "msg_g3": "CẬP NHẬT"
 }
