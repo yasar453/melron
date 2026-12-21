@@ -7,6 +7,6 @@
   "gameUrl": "https://github.com/yasar453/melron/releases/download/v2",
   "load": ["game"],
   "diller": ["de", "it", "fr", "pt", "en", "es", "ru", "tr", "ar", "ro","endo", "ko", "ja", "zh-CN", "zh-TW", "th", "vi", "pl"],
-  "gdataversion": 1,
-  "gdatamd5": "e7e9f2ded24c04d38ab6ced1ed44e616"
+  "gdataversion": 2,
+  "gdatamd5": "ad73a3fadc6332d4a2a5d8fbe24a26dc"
 }
